@@ -12,9 +12,37 @@
 Software Engineering student at 1337 School (42 Network) · Morocco
 Aspiring Cloud Engineer — currently building toward AWS, Docker, Terraform, and reliable infrastructure.
 
-[GitHub](https://github.com/ismaildeops) &nbsp;·&nbsp; LinkedIn <sub>(add your profile URL here)</sub>
+[GitHub](https://github.com/ismaildeops) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ismail-laakoubi/)
 
 </div>
+
+<br>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+
+**Code**
+
+Writing clean, carefully-tested C and Python, and understanding systems from the inside — memory, pointers, data structures, and how programs actually run.
+
+</td>
+<td align="center" valign="top" width="33%">
+
+**Automate**
+
+Scripting repetitive work in Bash and Python, and starting to build CI/CD pipelines and Infrastructure as Code with GitHub Actions and Terraform.
+
+</td>
+<td align="center" valign="top" width="34%">
+
+**Operate**
+
+Learning to deploy, monitor, and keep systems reliable — from Linux fundamentals toward AWS, Docker, and production-style infrastructure.
+
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -140,7 +168,7 @@ flowchart LR
 
 <div align="center">
 
-[GitHub](https://github.com/ismaildeops) &nbsp;·&nbsp; LinkedIn <sub>(add your profile URL here)</sub>
+[GitHub](https://github.com/ismaildeops) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ismail-laakoubi/)
 
 <sub>Open to internships, junior roles, and technical collaboration in Cloud Engineering and DevOps.</sub>
 
