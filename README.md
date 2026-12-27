@@ -18,31 +18,10 @@ Aspiring Cloud Engineer — currently building toward AWS, Docker, Terraform, an
 
 <br>
 
-<table>
-<tr>
-<td align="center" valign="top" width="33%">
-
-**Code**
-
-Writing clean, carefully-tested C and Python, and understanding systems from the inside — memory, pointers, data structures, and how programs actually run.
-
-</td>
-<td align="center" valign="top" width="33%">
-
-**Automate**
-
-Scripting repetitive work in Bash and Python, and starting to build CI/CD pipelines and Infrastructure as Code with GitHub Actions and Terraform.
-
-</td>
-<td align="center" valign="top" width="34%">
-
-**Operate**
-
-Learning to deploy, monitor, and keep systems reliable — from Linux fundamentals toward AWS, Docker, and production-style infrastructure.
-
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/code-automate-operate-dark.svg">
+  <img src="assets/code-automate-operate-light.svg" width="100%" alt="Diagram: Code connects to Automate, which connects to Operate, with Automate branching down to Linux and Cloud.">
+</picture>
 
 <br>
 
